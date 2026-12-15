@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ========================================================================
     // 2. Copy Email to Clipboard
     // ========================================================================
-    const copyBtn = document.getElementById("copy-email-btn");
+    const copyBtn = document.getElementById("email-copy-btn");
     const emailElement = document.getElementById("email-address");
 
     if (copyBtn && emailElement) {
