@@ -90,8 +90,6 @@
                             data-filter="cross-platform">Cross-Platform</button>
                         <button type="button" class="tab-btn" role="tab" aria-selected="false"
                             data-filter="web-data">Web &amp; Data</button>
-                        <button type="button" class="tab-btn" role="tab" aria-selected="false"
-                            data-filter="iot-edge">IoT &amp; Edge</button>
                     </div>
                 </div>
 
@@ -239,6 +237,71 @@
                                 Build Notes</a>
                         </footer>
                     </article>
+
+                    <!-- Project Card 5 -->
+                    <article class="project-card" data-category="systems-os">
+                        <header class="card-header">
+                            <h3>MYSHELL</h3>
+                            <span class="tag-badge">Learning Build</span>
+                        </header>
+                        <p class="Project-summary">Modular POSIX REPL shell written in C.</p>
+                        <dl class="project-details">
+                            <div class="details-row">
+                                <dt>Problem:</dt>
+                                <dd>Understand Unix shell fundamentals by building the core REPL, command parsing,
+                                    and process-execution path from scratch.</dd>
+                            </div>
+                            <div class="details-row">
+                                <dt>Architecture:</dt>
+                                <dd>Modular C design (parser, executor, built-ins, UI, utils): reads cwd-prompted
+                                    input with <code>getline</code>, tokenizes commands, dispatches built-ins via a
+                                    function table, and runs external programs with <code>fork</code>/<code>execvp</code>/<code>wait</code>.</dd>
+                            </div>
+                        </dl>
+                        <ul class="card-tech-stack">
+                            <li>C</li>
+                            <li>POSIX</li>
+                            <li>Process Control</li>
+                            <li>CLI</li>
+                            <li>GCC</li>
+                        </ul>
+                        <footer class="card-links">
+                            <a href="https://github.com/ChimunyaMasenke/myShell">Source Code</a>
+                            <a href="https://github.com/ChimunyaMasenke/myShell/blob/main/README.md">README &amp;
+                                Build Notes</a>
+                        </footer>
+                    </article>
+
+                    <!-- Project Card 6 -->
+                    <article class="project-card" data-category="web-data">
+                        <header class="card-header">
+                            <h3>PORTFOLIO WEBSITE</h3>
+                            <span class="tag-badge">Live</span>
+                        </header>
+                        <p class="Project-summary">Personal engineering portfolio site for showcasing systems and cross-platform projects.</p>
+                        <dl class="project-details">
+                            <div class="details-row">
+                                <dt>Problem:</dt>
+                                <dd>Present projects, technical capabilities, and contact details in a clear, fast format for recruiters and hackathon teams.</dd>
+                            </div>
+                            <div class="details-row">
+                                <dt>Architecture:</dt>
+                                <dd>Static semantic HTML/CSS single-page site with vanilla JavaScript for category-based project filtering (ARIA tab state) and clipboard email copy with fallback; deployed on GitHub Pages.</dd>
+                            </div>
+                        </dl>
+                        <ul class="card-tech-stack">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>ARIA</li>
+                            <li>GitHub Pages</li>
+                        </ul>
+                        <footer class="card-links">
+                            <a href="https://github.com/ChimunyaMasenke/portfolio">Source Code</a>
+                            <a href="https://chimunyamasenke.github.io/portfolio/">Live Site</a>
+                            <a href="#">README &amp; Build Notes</a>
+                        </footer>
+                    </article>
                 </div>
             </div>
         </section>
@@ -277,6 +340,8 @@
                             <li>HTML5</li>
                             <li>CSS3</li>
                             <li>JavaScript (ES6+)</li>
+                            <li>DOM Manipulation</li>
+                            <li>Accessibility (ARIA)</li>
                             <li>Python</li>
                             <li>Shell</li>
                             <li>REST APIs</li>
@@ -284,7 +349,7 @@
                     </div>
 
                     <div class="capability-column">
-                        <h3 class="column-badge">infrastructure &amp; Tooling</h3>
+                        <h3 class="column-badge">Infrastructure &amp; Tooling</h3>
                         <ul>
                             <li>Linux</li>
                             <li>Git/GitHub/GitLab</li>
@@ -292,6 +357,7 @@
                             <li>CMake</li>
                             <li>Makefile</li>
                             <li>CI/CD</li>
+                            <li>GitHub Pages</li>
                             <li>GDB</li>
                         </ul>
                     </div>
